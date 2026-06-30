@@ -1,0 +1,8 @@
+use_cnn: True
+n_real: 78  n_screen: 82
+cv_folds: 5
+cv_accuracy: 62.5%
+cv_auc: 0.669
+confusion_matrix [real,screen]:
+[[48 30]
+ [30 52]]
